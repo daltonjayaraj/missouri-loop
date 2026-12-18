@@ -1,3 +1,5 @@
-Missouri Loop | 17-second fictional film excerpt
-Unzip all files together. Open index.html, or place contents at the root of your existing Missouri Loop GitHub Pages publishing folder. No dependencies or build step; keep all assets next to index.html.
-This build includes only capsule departure and tube shots. The full 72s story and city renders are not included. The Chicago cover photograph is real and credited separately. Site is independent, not MoDOT endorsed. No actual route, travel time or performance is represented.
+Missouri Loop | Good luck, Dad
+Extract all files together. Open index.html in a browser with H.264 support. The site uses local assets and relative links. Internet access is needed only to visit the source links.
+This incremental edition contains the 17-second silent excerpt, with the departure and fictional time-compressed tube. The complete interview story is still in production. No agency endorsement or actual service is implied.
+Muted playback is attempted once where motion and browser preferences allow it. Native controls and a separate play button can start or pause playback. The text alternative and all three city comparisons work without JavaScript.
+Photo and film credits are in index.html and credit.json. Keep them with these files.
