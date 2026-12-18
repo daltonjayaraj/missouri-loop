@@ -1,8 +1,8 @@
 {
-  "version": "WIP r4.2 | 17-second excerpt",
+  "version": "r4.3 private | r4.2 excerpt + optional WIP14",
   "entry": "index.html",
   "sha256": {
-    "README.txt": "9419c10a900d05e148c05c85b1137eb70205f23a3f973bd7766cdf068ca6ae22",
+    "README.txt": "1c437837adefbe96b8136b9829053b76fdabd4a79f0903abb6f9da7c50875ac6",
     "app.1f98490eb230a6fc.js": "1f98490eb230a6fcce8ca509dab1c309c7542d9982099b538f8d66fb532fdca5",
     "app.2d209f6a2dd291c8.js": "2d209f6a2dd291c879e1e4ec89ae696315f3f9fb4e1d76b74285dcbe38b07f1c",
     "app.js": "2d209f6a2dd291c879e1e4ec89ae696315f3f9fb4e1d76b74285dcbe38b07f1c",
@@ -11,10 +11,11 @@
     "corridor-kc.svg": "84a5beb953d6a12d6c99187d71fc86baf6b794826e56222c4c39d57787e627d6",
     "credit.json": "dd0e8314c8ff28b85cc057292dd6b3926f9a670f1fcafce9db40e73d9a0fb475",
     "fallback.jpg": "1f705272bda7c9e7530e211a95897870f2a43217838754161a854d2de2bd817b",
-    "index.html": "74ceb478292e153f94ac4760e34c90d5da444dec7be38e0c8645521fe1a48b7f",
+    "index.html": "c2b03f754cea0869d4c678ceed1e000fdb9dbdb24cfd0f1abab1252ded8ca155",
     "journey.mp4": "4527126e0cf2d27178a9052db365675c887e6bd9685e60ed1fdeafc444a8a0f6",
     "poster.webp": "8ecb888447b2179a244640afb74ff6a4a60c22c4936f7e4f74c3674481677013",
     "style.80bdbee1d223bc58.css": "80bdbee1d223bc58fef0711c7196722b87fcad6a6edb5d162fce2a414b6fcbd4",
-    "style.css": "559ecde8ac166f9b731e62df535ed3f3fd7a14522d72d7f70b6a5109e94dad01"
+    "style.css": "559ecde8ac166f9b731e62df535ed3f3fd7a14522d72d7f70b6a5109e94dad01",
+    "farewell.560fdd17d3337455.mp4": "560fdd17d33374555ce2335b3c49a53e06ad8abed37f0d97084e1ed3e1759e3f"
   }
 }
