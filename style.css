@@ -141,3 +141,19 @@ em{font-style:italic;color:#ffe3bb}
 .cinema{background:#02080d;display:grid;place-items:center}
 video{width:100%;height:min(52vh,60vw);display:block;object-fit:contain}
 .filmcredit{display:flex;flex-wrap:wrap;justify-content:space-between;gap:5px;padding:15px 0;color:#fff}
+
+.filmhead{padding:24px 0 0}
+.filmhead h1{font-size:clamp(38px,4.9vw,70px)}
+.filmhead p{font-size:17px;line-height:1.5}
+.cinema{overflow:hidden;border:1px solid var(--line);border-radius:8px}
+video,#failed{display:block;width:100%;height:min(53vh,50.625vw);object-fit:contain}
+#filmcue{color:var(--amber);font-size:16px}
+.chapters,.filmbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.chapters{padding:12px 0}
+.chapters button{font-size:14px;padding:8px 17px}
+.chapters button[aria-current=true]{background:#97dfcd;color:var(--ink)}
+.filmbar{gap:22px;margin-bottom:16px}
+#shotList{padding:12px 0}#shotList summary{font-size:17px}
+#shotList li{max-width:75ch;margin-bottom:12px}
+#credits{overflow-wrap:anywhere}
+@media(max-width:690px){.filmhead p{font-size:15px}video,#failed{height:auto;aspect-ratio:16/9}.filmbar{gap:10px;font-size:15px}.chapters button{padding:8px 12px}}

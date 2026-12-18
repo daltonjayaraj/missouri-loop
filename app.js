@@ -15,3 +15,34 @@ function choose(i){
 routeButtons.forEach((b,i)=>b.onclick=()=>choose(i));choose(0);
 $('.choices').hidden=false;
 $('#alternates').hidden=true;
+
+const film=document.querySelector('video');
+const chapterButtons=Array.from(document.querySelectorAll('.chapters button'));
+const cue=$('#filmcue'),shotList=$('#shotList');
+function syncChapter(){
+ const current=chapterButtons.filter(button=>+button.dataset.t<=film.currentTime).length-1;
+ if(current<0)return;
+ if(chapterButtons[current].getAttribute('aria-current')==='true')return;
+ chapterButtons.forEach((button,i)=>button.setAttribute('aria-current',String(current===i)));
+ cue.textContent=chapterButtons[current].dataset.caption;
+}
+for(const b of chapterButtons){
+ b.onclick=()=>{film.pause();film.currentTime=+b.dataset.t;syncChapter();film.focus({preventScroll:true})};
+}
+for(const event of ['loadedmetadata','timeupdate','seeking','seeked','play'])film.addEventListener(event,syncChapter);
+film.addEventListener('ended',()=>{$('#continue').hidden=false});
+function noFilm(){film.hidden=true;$('.chapters').hidden=true;$('#failed').hidden=false;shotList.open=true}
+film.addEventListener('error',noFilm);
+if(film.error)noFilm();else{$('.chapters').hidden=false;syncChapter()}
+document.querySelectorAll('a[href="#routes"],a[href="#credits"]').forEach(a=>a.addEventListener('click',()=>film.pause()));
+document.addEventListener('visibilitychange',()=>{if(document.hidden)film.pause()});
+if(window.IntersectionObserver)new IntersectionObserver(([entry])=>{if(!entry.isIntersecting)film.pause()}).observe(film);
+matchMedia('(prefers-reduced-motion: reduce)').addEventListener?.('change',()=>film.pause());
+if(film.requestVideoFrameCallback){
+ function follow(t,meta){
+   const i=chapterButtons.findIndex(b=>Math.abs(+b.dataset.t-meta.mediaTime)<.015);
+   if(i>=0){chapterButtons.forEach((b,n)=>b.setAttribute('aria-current',String(n===i)));cue.textContent=chapterButtons[i].dataset.caption}
+   film.requestVideoFrameCallback(follow)
+ }
+ film.requestVideoFrameCallback(follow)
+}

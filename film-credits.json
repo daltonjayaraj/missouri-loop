@@ -1,0 +1,109 @@
+{
+  "file": "journey.mp4",
+  "adapterLicense": "CC BY-SA 4.0 International",
+  "adapterLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "format": "960x540 24 fps H.264 yuv420p silent fast-start, cuts at 4 and 8 seconds. Normal timing. Added separate journeys banner throughout.",
+  "missing": [
+    "02 boarding",
+    "03 sitting down",
+    "06 optional archival arrival omitted"
+  ],
+  "clips": [
+    {
+      "timeline": [
+        0,
+        4
+      ],
+      "sourceRange": "15–19 seconds",
+      "changes": "Fitted 960x540 without cropping, muted, labeled and re-encoded. Operator unverified.",
+      "receipt": {
+        "filename": "fuessen-720.webm",
+        "phase": "Opening station entry",
+        "title": "Walking into Füssen station.webm",
+        "author": "Morn",
+        "date_filmed": "2014-06-05",
+        "location": "Füssen railway station, Bavaria, Germany",
+        "mode": "Walking toward conventional railway platforms",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Walking_into_F%C3%BCssen_station.webm",
+        "original_media_url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Walking_into_F%C3%BCssen_station.webm",
+        "media_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3c/Walking_into_F%C3%BCssen_station.webm/Walking_into_F%C3%BCssen_station.webm.720p.vp9.webm",
+        "license": "CC BY-SA 4.0 International",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "original_duration_seconds": 59,
+        "download_duration_seconds": 59.008,
+        "bytes": 19441011,
+        "sha256": "3f7acdb35e31ff84e9964c05735eb516ef145e04868ac4d464af7bc6df952244",
+        "resolution": "1280 × 720 landscape, upright 16:9, 30 fps, VP9/Opus",
+        "recommended_range_seconds": [
+          12,
+          24
+        ],
+        "transformation": "Complete Wikimedia 720p VP9 transcode as downloaded. No local edits. Original media request returned HTTP 429.",
+        "verification": "Decoded frames at four-second intervals show forward walking across forecourt, bicycles passing on both sides, entry through arch, covered passage, turn toward tracks and eventual look back. 12 distinct one-second frame hashes from 12 to 24 seconds.",
+        "caption": "Füssen, Germany · Railway station entrance, 2014 · Separate reference journey",
+        "credit": "Walking into Füssen station.webm by Morn, via Wikimedia Commons, CC BY-SA 4.0. Link the source and license, disclose excerpt, mute or crop as applicable, and license shared adaptations under CC BY-SA 4.0.",
+        "limits": "No verified Missouri walk located. Do not imply current station appearance, Missouri boarding, a continuous route, Hyperloop operation, trip time or endorsement. Recommend muted playback. Audio and individual releases were not separately verified."
+      }
+    },
+    {
+      "timeline": [
+        4,
+        8
+      ],
+      "sourceRange": "6–10 seconds",
+      "changes": "Normal timing, full frame fitted to 720x540 with side padding, burned-in caption, silent, 24 fps H.264 yuv420p fast-start.",
+      "receipt": {
+        "phase": "04 · departure in progress",
+        "filename": "04-departure.mp4",
+        "location": "Chicago, Illinois, USA · entering BNSF line, 19 September 2011",
+        "mode": "Metra conventional commuter rail, side window view. Separate journey. Neither Missouri nor Hyperloop. No agency endorsement.",
+        "label": "Chicago · Metra · Window view / Conventional rail reference · Separate journey",
+        "title": "METRA train leaving Chicago",
+        "author": "GK Tramrunner RU",
+        "source_url": "https://commons.wikimedia.org/wiki/File:METRA_train_leaving_Chicago.webm",
+        "media_url": "https://upload.wikimedia.org/wikipedia/commons/6/67/METRA_train_leaving_Chicago.webm",
+        "transcode_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/6/67/METRA_train_leaving_Chicago.webm/METRA_train_leaving_Chicago.webm.480p.vp9.webm",
+        "local_source": "work/chi-map/video/metra.webm",
+        "license": "CC BY-SA 4.0 International, original and adaptation",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "original_duration": "30 seconds listed, 29.551 seconds in Commons VP9 copy",
+        "original_resolution": "640x480",
+        "time_range": "00:06.000 to 00:10.000",
+        "transformation": "Normal timing, full frame fitted to 720x540 with side padding, burned-in caption, silent, 24 fps H.264 yuv420p fast-start.",
+        "resolution": "960x540",
+        "motion": "Foreground signal crosses frame as distant bridge shifts more slowly and overpass approaches. Already rolling. No stationary start, acceleration claim or named station.",
+        "editor": "Keep label and attribution. Apply share-alike to adaptations. Avoid duplicating this same Chicago source."
+      }
+    },
+    {
+      "timeline": [
+        8,
+        12
+      ],
+      "sourceRange": "00:00.037–00:04.037 from first video frame",
+      "changes": "First four seconds, audio removed, scaled without cropping or padding, frame rate converted without speed change. Added upper-left location, operator, conventional rail and viewpoint label.",
+      "receipt": {
+        "phase": "05 Tunnel / real rail POV",
+        "filename": "05-copenhagen.mp4",
+        "title": "Driverless train in Copenhagen.webm",
+        "author": "Pete (comedynose)",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Driverless_train_in_Copenhagen.webm",
+        "originalPost": "https://www.flickr.com/photos/comedynose/14950652595/",
+        "mediaUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Driverless_train_in_Copenhagen.webm",
+        "transcodeUsed": "https://upload.wikimedia.org/wikipedia/commons/transcoded/e/eb/Driverless_train_in_Copenhagen.webm/Driverless_train_in_Copenhagen.webm.720p.vp9.webm",
+        "license": "CC BY 2.0 Generic",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "location": "Copenhagen, Denmark. Exact tunnel segment unspecified.",
+        "operator": "Metro Service",
+        "operatorSource": "https://metroservice.dk/en/what-we-do/the-metro/",
+        "viewpoint": "Passenger front seat on a driverless Copenhagen Metro train, conventional rail reference from a separate journey.",
+        "motion": "Checked decoded frames at half-second, 1.5, 2.5 and 3.5 seconds. The train passes a dark opening and a wall sign as the illuminated walkway and round tunnel expand into view. No speed or acceleration measurement.",
+        "originalDuration": "58 s per Commons, 58.329 s for Wikimedia transcode",
+        "sourceResolution": "1920×1080 original, 1280×720 Wikimedia VP9 rendition",
+        "sourceRange": "00:00.037–00:04.037 from first video frame",
+        "changes": "First four seconds, audio removed, scaled without cropping or padding, frame rate converted without speed change. Added upper-left location, operator, conventional rail and viewpoint label.",
+        "output": "960×540, H.264 MP4, yuv420p, 24 fps, fast-start, silent, 4 seconds"
+      }
+    }
+  ]
+}

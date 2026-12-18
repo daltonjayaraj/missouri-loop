@@ -1,0 +1,15 @@
+{
+  "entry": "index.html",
+  "version": "preview03",
+  "sha256": {
+    "README.md": "1df729aa1b7201d1d51e973a332119e56ecec16bdb777be053af52ac5f458401",
+    "app.js": "141da870cca1f06fa77902cc6417f0800924d22d534f56ef6ac79824a6533303",
+    "corridor-chi.svg": "78f281a99160f7dd8b5be8b3e60d27264689bdb694b5932444cbd9d99c9c9961",
+    "corridor-dal.svg": "25bd0c65e3378f660076bae5b46fc58cf96028a0beab405794c3107c09e43c69",
+    "corridor-kc.svg": "84a5beb953d6a12d6c99187d71fc86baf6b794826e56222c4c39d57787e627d6",
+    "index.html": "8bce45efa031e6f55c589d02bb01f45695cf235ade0755b5e73d65a0906ba64e",
+    "journey.mp4": "96e204516b573a7afcaccf4dee76e69beef574a309ec37220d3efe605a343ca1",
+    "opening.jpg": "1fec0c218e02633824ebf7a855f62dd51c51e775a54ffb0ce90528fc0717b301",
+    "style.css": "f13e7c0d16b8da5d46fc028897f280945d34f5187259cf72d3e99b69d5ffbf64"
+  }
+}
