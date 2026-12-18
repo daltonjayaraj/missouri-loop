@@ -112,7 +112,7 @@ window.addEventListener('pagehide',()=>film.pause());
     request++;
     if (!video.error) update();
   });
-  video.addEventListener('ended', () => update('Film complete.'));
+  video.addEventListener('ended', () => update('Excerpt complete'));
   video.addEventListener('error', failed);
   document.addEventListener('click', event => {
     if (event.target?.closest?.(routes)) stop();

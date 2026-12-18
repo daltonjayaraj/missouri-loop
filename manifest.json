@@ -1,19 +1,20 @@
 {
-  "version": "WIP r4 | 17-second departure and tunnel study",
+  "version": "WIP r4.1 | 17-second excerpt",
   "entry": "index.html",
   "sha256": {
-    "README.txt": "e5baf641e400e2c0dbb7a3a4c9b1d9c27904d1ae1ba01ba3bd9d77873ae28213",
-    "app.js": "1f98490eb230a6fcce8ca509dab1c309c7542d9982099b538f8d66fb532fdca5",
+    "README.txt": "0db590f4dfc51b038d06c483b7352f6e8e97e87dbe3a165cea108a83f32df0ba",
+    "app.1f98490eb230a6fc.js": "1f98490eb230a6fcce8ca509dab1c309c7542d9982099b538f8d66fb532fdca5",
+    "app.js": "2d209f6a2dd291c879e1e4ec89ae696315f3f9fb4e1d76b74285dcbe38b07f1c",
     "corridor-chi.svg": "78f281a99160f7dd8b5be8b3e60d27264689bdb694b5932444cbd9d99c9c9961",
     "corridor-dal.svg": "25bd0c65e3378f660076bae5b46fc58cf96028a0beab405794c3107c09e43c69",
     "corridor-kc.svg": "84a5beb953d6a12d6c99187d71fc86baf6b794826e56222c4c39d57787e627d6",
     "credit.json": "dd0e8314c8ff28b85cc057292dd6b3926f9a670f1fcafce9db40e73d9a0fb475",
     "fallback.jpg": "1f705272bda7c9e7530e211a95897870f2a43217838754161a854d2de2bd817b",
-    "index.html": "4a7ca6489da1588c86ed51020ab0f36ee656967ab9f1cca03a596d4f0c8c1e63",
+    "index.html": "7caeb78505f854d282dcfa611ddb97ece961c0ac002cc09c4c582ae267789506",
     "journey.mp4": "4527126e0cf2d27178a9052db365675c887e6bd9685e60ed1fdeafc444a8a0f6",
     "poster.webp": "8ecb888447b2179a244640afb74ff6a4a60c22c4936f7e4f74c3674481677013",
-    "style.css": "559ecde8ac166f9b731e62df535ed3f3fd7a14522d72d7f70b6a5109e94dad01",
     "style.80bdbee1d223bc58.css": "80bdbee1d223bc58fef0711c7196722b87fcad6a6edb5d162fce2a414b6fcbd4",
-    "app.1f98490eb230a6fc.js": "1f98490eb230a6fcce8ca509dab1c309c7542d9982099b538f8d66fb532fdca5"
+    "style.css": "559ecde8ac166f9b731e62df535ed3f3fd7a14522d72d7f70b6a5109e94dad01",
+    "app.2d209f6a2dd291c8.js": "2d209f6a2dd291c879e1e4ec89ae696315f3f9fb4e1d76b74285dcbe38b07f1c"
   }
 }
