@@ -1,4 +1,3 @@
-Missouri Loop | work-in-progress
-Extract all files; open index.html or serve this folder on an HTTPS static host. Keep the MP4 beside index.html. No build or dependencies.
-In Chrome, independent QA observed the playback clock advance and the video frames move. Test inline playback on iPad Safari after deploying.
-This release includes Budapest cab departure only, not the planned station/boarding/seating sequence. The film and poster credit is in index.html and rail-pov.md. This is an independent concept, not an endorsed project or a depiction of Missouri Hyperloop.
+Missouri Loop | 17-second fictional film excerpt
+Unzip all files together. Open index.html, or place contents at the root of your existing Missouri Loop GitHub Pages publishing folder. No dependencies or build step; keep all assets next to index.html.
+This build includes only capsule departure and tube shots. The full 72s story and city renders are not included. The Chicago cover photograph is real and credited separately. Site is independent, not MoDOT endorsed. No actual route, travel time or performance is represented.

@@ -9,10 +9,10 @@ function choose(i){
  $('#question').textContent=questions[i];
  const img=new Image();
  img.src='corridor-'+['kc','chi','dal'][i]+'.svg';
- img.alt='Unscaled corridor idea, '+pair+'. City symbols only.';
+ img.alt='Unscaled corridor idea, '+pair+'. No station or route selected.';
  $('#diagram').replaceChildren(img);
 }
-routeButtons.forEach((b,i)=>b.onclick=()=>choose(i));choose(0);
+routeButtons.forEach((b,i)=>b.onclick=()=>choose(i));choose(1);
 $('.choices').hidden=false;
 $('#alternates').hidden=true;
 
@@ -34,7 +34,7 @@ film.addEventListener('ended',()=>{$('#continue').hidden=false});
 function noFilm(){film.hidden=true;$('.chapters').hidden=true;$('#failed').hidden=false;shotList.open=true}
 film.addEventListener('error',noFilm);
 if(film.error)noFilm();else{$('.chapters').hidden=false;syncChapter()}
-document.querySelectorAll('a[href="#routes"],a[href="#credits"]').forEach(a=>a.addEventListener('click',()=>film.pause()));
+document.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>film.pause()));
 document.addEventListener('visibilitychange',()=>{if(document.hidden)film.pause()});
 if(window.IntersectionObserver)new IntersectionObserver(([entry])=>{if(!entry.isIntersecting)film.pause()}).observe(film);
 matchMedia('(prefers-reduced-motion: reduce)').addEventListener?.('change',()=>film.pause());
@@ -46,3 +46,4 @@ if(film.requestVideoFrameCallback){
  }
  film.requestVideoFrameCallback(follow)
 }
+window.addEventListener('pagehide',()=>film.pause());

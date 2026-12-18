@@ -1,15 +1,15 @@
 {
-  "entry": "index.html",
-  "version": "preview03",
+  "version": "Internal 17-second excerpt",
   "sha256": {
-    "README.md": "1df729aa1b7201d1d51e973a332119e56ecec16bdb777be053af52ac5f458401",
-    "app.js": "141da870cca1f06fa77902cc6417f0800924d22d534f56ef6ac79824a6533303",
+    "app.js": "7b3110ba95ff8e26bea20e910df4c99d560eb45caebc87d2b6ce2b10bbf73247",
     "corridor-chi.svg": "78f281a99160f7dd8b5be8b3e60d27264689bdb694b5932444cbd9d99c9c9961",
     "corridor-dal.svg": "25bd0c65e3378f660076bae5b46fc58cf96028a0beab405794c3107c09e43c69",
     "corridor-kc.svg": "84a5beb953d6a12d6c99187d71fc86baf6b794826e56222c4c39d57787e627d6",
-    "index.html": "8bce45efa031e6f55c589d02bb01f45695cf235ade0755b5e73d65a0906ba64e",
-    "journey.mp4": "96e204516b573a7afcaccf4dee76e69beef574a309ec37220d3efe605a343ca1",
-    "opening.jpg": "1fec0c218e02633824ebf7a855f62dd51c51e775a54ffb0ce90528fc0717b301",
-    "style.css": "f13e7c0d16b8da5d46fc028897f280945d34f5187259cf72d3e99b69d5ffbf64"
+    "credit.json": "dd0e8314c8ff28b85cc057292dd6b3926f9a670f1fcafce9db40e73d9a0fb475",
+    "fallback.jpg": "1f705272bda7c9e7530e211a95897870f2a43217838754161a854d2de2bd817b",
+    "index.html": "3ab028312d509203891975dd857426c9f6ac2154c120c04c0e0f800ffe7a793a",
+    "journey.mp4": "4527126e0cf2d27178a9052db365675c887e6bd9685e60ed1fdeafc444a8a0f6",
+    "poster.webp": "8ecb888447b2179a244640afb74ff6a4a60c22c4936f7e4f74c3674481677013",
+    "style.css": "d8fcf4c6a645b1d900c2114b44fe681abff3f796553a65434acd837728709733"
   }
 }

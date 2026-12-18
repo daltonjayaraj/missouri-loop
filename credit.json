@@ -1,0 +1,14 @@
+{
+  "files": ["poster.webp", "fallback.jpg"],
+  "title": "Chicago River Sunrise",
+  "author": "edward stojakovic",
+  "source": "https://www.flickr.com/photos/26736723@N00/14062466640/",
+  "license_record": "https://commons.wikimedia.org/wiki/File:Chicago_River_Sunrise_(14062466640).jpg",
+  "media_url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Chicago_River_Sunrise_%2814062466640%29.jpg",
+  "license": "CC BY 2.0 Generic",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "changes": "Cropped 4608x3456 photograph to 3072x1728 at x=768 y=1200 to exclude signage, scaled proportionally to 1280x720, stripped metadata and compressed as WebP and progressive JPEG.",
+  "alt": "Morning sun on downtown towers and a bridge over the Chicago River, seen from Michigan Avenue.",
+  "credit": "Chicago River Sunrise by edward stojakovic, CC BY 2.0, cropped and resized.",
+  "caption": "Chicago, Illinois. Destination photograph for a fictional, time-compressed commute."
+}
