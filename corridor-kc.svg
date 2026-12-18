@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-labelledby="title desc">
+<title id="title">Westbound concept from St. Louis to Kansas City</title>
+<desc id="desc">An illustrative dotted arc over a simplified Missouri outline. City markers represent metropolitan areas. No station sites or approved alignment are shown.</desc>
+<defs>
+ <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M0 5V0H5" fill="none" stroke="#426377" stroke-width="2"/></pattern>
+ <linearGradient id="land" x2="0" y2="1"><stop stop-color="#173b48"/><stop offset="1" stop-color="#0b222e"/></linearGradient>
+ <g id="city"><circle r="32" fill="currentColor" opacity=".09"/><circle r="22" stroke="currentColor" opacity=".45" fill="none"/><circle r="12" fill="#07131c" stroke="currentColor" stroke-width="3"/><circle r="5" fill="currentColor"/></g>
+</defs>
+<rect width="960" height="600" fill="#07131c"/>
+<rect width="960" height="600" fill="url(#grid)" opacity=".38"/>
+<path d="M184 88Q378 95 600 86L616 107 609 120 617 138 621 158 642 182 676 205 673 220 689 223 703 216 716 223 709 241 716 256 697 279 700 299 726 325 753 339 747 359 765 377 776 379 781 406 774 425 786 446 801 443 797 456 783 469 786 483 773 500 765 532 686 534 706 509 700 496 267 501 262 244 247 231 234 214 247 203 241 194 222 190 224 174 213 162 216 151 199 135 201 123Z" fill="url(#land)" stroke="#507685" stroke-width="2" stroke-linejoin="round"/>
+<g font-family="system-ui,sans-serif" fill="#e8f0f2">
+ <text x="40" y="52" font-size="21" letter-spacing="3" font-weight="600" fill="#ffbc72">WESTBOUND CONCEPT</text>
+ <text x="477" y="401" text-anchor="middle" fill="#86a7b4" font-size="24" letter-spacing="9">MISSOURI</text>
+ <path d="M710 256Q498 145 262 244" fill="none" stroke="#5ae1ce" stroke-width="6" stroke-linecap="round" stroke-dasharray=".1 15"/>
+ <path d="M506 185L474 197 506 209 499 197Z" fill="#5ae1ce" stroke="#14333f" stroke-width="4" stroke-linejoin="round"/>
+ <use href="#city" x="262" y="244" color="#5ae1ce"/>
+ <use href="#city" x="710" y="256" color="#ffbc72"/>
+ <g font-size="34" font-weight="650"><text x="230" y="314" text-anchor="middle">Kansas City</text><text x="795" y="314" text-anchor="middle">St. Louis</text></g>
+ <path d="M40 547H920" stroke="#375462"/>
+ <text x="480" y="581" font-size="21" text-anchor="middle" fill="#c2d4dc">Illustrative only · No approved route or station sites shown · Not to scale</text>
+</g>
+</svg>

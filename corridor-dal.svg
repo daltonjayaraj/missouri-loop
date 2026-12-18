@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="540" viewBox="0 0 960 540" role="img" aria-labelledby="title desc">
+<title id="title">St. Louis to Dallas · Interstate concept</title>
+<desc id="desc">A dashed arc links two city symbols across abstract bands. The graphic is independent and illustrative. Alignment, station sites and feasibility are undetermined.</desc>
+<defs>
+ <pattern id="mesh" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="16" cy="16" r="1.2" fill="#42707c" opacity=".55"/></pattern>
+ <linearGradient id="link" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#ffbc72"/><stop offset=".5" stop-color="#bfeae1"/><stop offset="1" stop-color="#5ae1ce"/></linearGradient>
+ <path id="arc" d="M764 142C535 142 425 375 187 375"/>
+ <g id="city" stroke="currentColor"><circle r="45" opacity=".1" fill="currentColor"/><circle r="31" fill="none" opacity=".45"/><circle r="16" fill="#07131c" stroke-width="3"/><circle r="6" fill="currentColor"/></g>
+</defs>
+<path fill="#07131c" d="M0 0H960V540H0Z"/>
+<path fill="#0e2431" d="M0 214H273L350 179H960V296H595L533 331H0Z"/>
+<path stroke="#43606d" fill="none" stroke-dasharray="4 6" d="M0 214H273L350 179H960M0 331H533L595 296H960"/>
+<path fill="url(#mesh)" d="M0 0H960V464H0Z"/>
+<g fill="none" stroke="url(#link)">
+ <use xlink:href="#arc" stroke-width="54" opacity=".055"/>
+ <use xlink:href="#arc" stroke-width="20" opacity=".12"/>
+ <use xlink:href="#arc" stroke-width="5" stroke-linecap="round" stroke-dasharray="13 12"/>
+</g>
+<use xlink:href="#city" x="764" y="142" color="#5ae1ce"/>
+<use xlink:href="#city" x="187" y="375" color="#ffbc72"/>
+<g font-family="Arial, sans-serif" fill="#e8f0f2">
+ <text x="42" y="54" fill="#5ae1ce" font-size="20" letter-spacing="3">MULTISTATE CONCEPT</text>
+ <g font-size="40" font-weight="bold">
+  <text x="698" y="109" text-anchor="end">St. Louis</text>
+  <text x="250" y="423">Dallas</text>
+ </g>
+ <path stroke="#365360" d="M42 464H918"/>
+ <text x="42" y="508" font-size="23" fill="#ffbc72">Illustration only</text>
+ <text x="918" y="508" font-size="23" text-anchor="end">Route, stations and feasibility undetermined</text>
+</g>
+</svg>
